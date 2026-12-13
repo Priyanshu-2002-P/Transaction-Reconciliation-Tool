@@ -1,0 +1,7 @@
+Transaction_ID,Date,Description,Amount
+TXN001,2026-01-01,Salary Credit,25000
+TXN002,2026-01-02,Online Shopping,1800
+TXN003,2026-01-03,Electricity Bill,2200
+TXN005,2026-01-05,Food Payment,800
+TXN006,2026-01-06,Internet Bill,1200
+TXN007,2026-01-07,Office Expense,3000
